@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML form</title>
+  </head>
+  <body>
+    <form action="./server.py">
+      <!-- 1. text  -->
+      <label for="firstname">Ismingiz:</label>
+      <input
+        type="text"
+        id="firstname"
+        placeholder="Ism kiriting"
+        name="firstname"
+      />
+      <br />
+      <br />
+      <!-- 2. password -->
+      <label for="password">Parol:</label>
+      <input
+        type="password"
+        id="password"
+        placeholder="Parol kiriting"
+        name="password"
+      />
+      <br />
+      <br />
+      <!-- 3. email -->
+      <label for="email">Emailingiz:</label>
+      <input
+        type="email"
+        id="email"
+        placeholder="Email kiriting"
+        name="email"
+      />
+      <br />
+      <br />
+      <!-- 4. number -->
+      <label for="age">Yoshingiz:</label>
+      <input type="number" id="age" placeholder="Yosh kiriting:" name="age" />
+      <br />
+      <br />
+      <!-- 5. date -->
+      <label for="birthday">Tug'ilgan kuningiz:</label>
+      <input type="date" id="birthday" name="birthday" />
+      <br />
+      <br />
+      <!-- 6. datetime-local  -->
+      <label for="currentDayTime">Hozirgi kun va vaqt:</label>
+      <input type="datetime-local" id="currentDayTime" name="currentDayTime" />
+      <br />
+      <br />
+      <!-- 7. file -->
+      <label for="file">Fayl(rasm, word, excel, pdf) yuklang:</label>
+      <input type="file" id="file" name="file" accept="image/png, image/jpeg" />
+      <br />
+      <br />
+      <!-- 8. Radio -->
+      <p>Jinsni tanlang:</p>
+      <label for="male">Erkak:</label>
+      <input type="radio" id="male" name="gender" value="male" />
+      <br />
+      <br />
+      <label for="female">Ayol:</label>
+      <input type="radio" id="female" name="gender" value="female" />
+      <br />
+      <br />
+      <!-- 9. Checkbox -->
+      <p>Sevimli smartfonlaringizni tanlang:</p>
+      <label for="iphone">iPhone 17 Pro Max</label>
+      <input type="checkbox" id="iphone" name="phone1" value="iPhone17ProMax" />
+      <br />
+      <label for="samsung">Samsung S25 Ultra</label>
+      <input
+        type="checkbox"
+        id="samsung"
+        name="phone2"
+        value="samsungS25Ultra"
+      />
+      <label for="pixel">Google Pixel 10 Pro</label>
+      <input
+        type="checkbox"
+        id="pixel"
+        name="phone3"
+        value="googlePixel10Pro"
+      />
+      <br />
+      <br />
+      <p>Amir Temur qachon tug'ilgan?</p>
+      <!-- name="amirTemurBirthday", id="year1", value="1336"  -->
+      <!-- 1. 1336 -->
+      <!-- 2. 1340 -->
+      <!-- 3. 1338 -->
+      <!-- 4. 1335 -->
+
+      <button type="submit">Jo'natish</button>
+    </form>
+  </body>
+</html>

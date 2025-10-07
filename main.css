@@ -1,0 +1,22 @@
+.input {
+  height: 100px;
+}
+.card__data {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.card__wrapper {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+.features__bottom {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.pricing__bottom {
+  display: flex;
+  gap: 24px;
+}
